@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday to Ainammmmm</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(270deg,
+        red, orange, yellow, green, cyan, blue, violet);
+      background-size: 800% 800%;
+      animation: rainbow 12s ease infinite;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      overflow: hidden;
+    }
+
+    @keyframes rainbow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .heart {
+      position: fixed;
+      color: pink;
+      font-size: 24px;
+      animation: float 6s infinite ease-in;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh); opacity: 0; }
+      30% { opacity: 1; }
+      100% { transform: translateY(-10vh); opacity: 0; }
+    }
+
+    .card {
+      position: relative;
+      width: 380px;
+      padding: 70px 35px 35px;
+      text-align: center;
+      background: transparent;
+    }
+
+    .heart-layer {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      width: 380px;
+      height: 340px;
+      background: #ffb6c1;
+      transform: rotate(-45deg);
+      border-radius: 20px;
+      z-index: -1;
+    }
+
+    .heart-layer::before,
+    .heart-layer::after {
+      content: "";
+      position: absolute;
+      width: 380px;
+      height: 340px;
+      background: inherit;
+      border-radius: 50%;
+    }
+
+    .heart-layer::before {
+      top: -170px;
+      left: 0;
+    }
+
+    .heart-layer::after {
+      left: 190px;
+      top: 0;
+    }
+
+    .heart-layer.layer2 {
+      transform: rotate(-45deg) scale(1.05);
+      background: #ff8fab;
+      opacity: 0.7;
+      z-index: -2;
+    }
+
+    .heart-layer.layer3 {
+      transform: rotate(-45deg) scale(1.12);
+      backgroun
+
+    .photo {
+      width: 240px;
+      border-radius: 25px;
+      border: 6px solid #ffb6c1;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      color: #ff4d6d;
+      margin: 10px 0;
+    }
+
+    .wish {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.7;
+    }
+
+    .icons {
+      font-size: 26px;
+      margin: 10px 0;
+    }
+
+    .kitty {
+      width: 80px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- หัวใจลอย -->
+  <div class="heart" style="left:10%">💖</div>
+  <div class="heart" style="left:25%; animation-delay:1s">💕</div>
+  <div class="heart" style="left:45%; animation-delay:2s">💗</div>
+  <div class="heart" style="left:65%; animation-delay:3s">💞</div>
+  <div class="heart" style="left:80%; animation-delay:4s">💘</div>
+
+  <div class="card">
+    <img src="ainammo.jpg" alt="ainammo.jpg" class="ainammo.jpg" />
+
+    <h1>🎂 Happy Birthday 🎉</h1>
+
+    <div class="icons">🎈🎂💖🎉</div>
+
+    <p class="wish">
+      สุขสันต์วันเกิดนะไอ 💕<br>
+      มันอาจจะไม่ค่อยสวย แต่เค้าตั้งใจทำให้นะ
+      ขอให้ไอได้เกรด A เย้อๆ เลย ✨<br>
+      สมหวังในทุกสิ่งที่ตั้งใจมีคนรัก
+      มีคนซัพพอร์ตเสมอ
+      เจอแต่คนใจดีนะ เพื่อน 🤍
+    </p>
+
+
+    <div class="icons">🎀 pphatsara_m 🎀</div>
+  </div>
+
+</body>
+</html>
